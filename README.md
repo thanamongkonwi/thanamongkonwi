@@ -1,0 +1,31 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/AUTH-LEVEL_ADMIN-brightgreen?style=for-the-badge&logo=auth0&logoColor=white" />
+  <img src="https://img.shields.io/badge/RANK-SENIOR_DEVOPS_ENGINEER-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/INTEL-COMMUNICATION_ENGINEER-brightgreen?style=for-the-badge" />
+</p>
+
+---
+
+### 🛡️ OPERATIONAL SUMMARY (ENCRYPTED)
+
+> "Automating the invisible. Securing the impossible. Architecting reliability at the speed of code."
+
+Experienced **Senior DevOps Engineer** dedicated to building secure, scalable, and zero-bloat infrastructure. Operating under a **Shift-Left** mindset, I ensure that every pipeline is a fortress and every environment is optimized for peak performance.
+
+---
+
+### 🏗️ THE ARCHITECT'S ARSENAL (TECH STACK)
+
+| ☁️ Cloud & Infrastructure | ⚡ CI/CD & GitOps |
+| --- | --- |
+| ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1628?style=flat-square&logo=helm&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) |
+| **🔐 Security & Governance** | **💻 Terminal & Automation** |
+| ![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white) ![Bash](https://img.shields.io/badge/GNU_Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) |
+
+---
+
+### 🧬 CORE SYSTEM PROTOCOLS
+
+*   🚀 **High-Performance Infrastructure**: เชี่ยวชาญการจัดการ Kubernetes Cluster และ Service Mesh (Istio).
+*   🛠️ **GitOps Implementation**: การปรับใช้ ArgoCD และ CI/CD pipelines ในระดับองค์กร.
+*   🔍 **System Reliability**: มุ่งเน้นการทำ Monitoring และสร้างระบบที่มี High Availability.
